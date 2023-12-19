@@ -22,7 +22,7 @@ Walk Through :
 
 <h4>
 
-  - Click one of the Distros below for Detailed steps
+> - Click one of the Distros below for Detailed steps
 
 | Distro          | non Systemd | Immutable | musl support | compilation support |
 |-----------------|:-----------:|:---------:|:------------:|:------------------:|
