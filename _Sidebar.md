@@ -76,6 +76,8 @@ Why ?
 <h4>
 
    * [Why only BTRFS ?](fs)
+   
+   * [Why a Single File ?](singleFile) 
     
    * [Why does this even exist ?](why)
 
