@@ -1,4 +1,3 @@
-
 # Why Does This Exist?
 
 Why not?
@@ -9,7 +8,7 @@ In the year 2020,
 
 the distro hopping saga began
 
-a continuous switch between distributions in pursuit of the perfect system (a seemingly futile endeavor). 
+a continuous switch between distributions in pursuit of the perfect system (yeah, stupid right ?). 
 
 This process was quite cumbersome, 
 - mostly steps became repetitive
