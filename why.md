@@ -18,8 +18,9 @@ The steps were also very repetitive, such as partitioning and other tasks.
 Here are my opinions:
 
 * Knowledge of installing a system is not really needed for using it. (One can always learn after getting a working system.)
-* Installing a system through the terminal might be an achievement for the first time. But afterward, it's just a waste of time.
-* To learn how to build a bootable system from scratch (I don't know how useful this will be), directly go for [LFS](https://www.linuxfromscratch.org/), as bootstrapping distributions with a package manager barely teaches anything else than using that package manager itself.
+  * Maintaining the distro after installation will provide better knowledge, which will be more useful.
+* While installing a system through the terminal might be an achievement for the first time, afterward, it's often just a waste of time.
+* To learn how to build a bootable system from scratch (the usefulness of which is uncertain), consider going directly for [LFS](https://www.linuxfromscratch.org/). Bootstrapping distributions with a package manager barely teaches anything else than using that package manager itself.
 
 So, I decided to create this.
 
