@@ -47,11 +47,11 @@ For Instructions Follow That [Sidebar &rarr;](_Sidebar)
 
 > Create issues **[here](https://codeberg.org/zz/sh/issues)**
 
-> Continuation of **[Aunix on GitLab](https://gitlab.com/z.z/sh)**
+> Continuation of **[Aunix](https://gitlab.com/z.z/sh)** on GitLab
 
-> Please, Go through the whole wiki. Instructions may change in future.
+> Please, Go through the whole wiki. Instructions may change in future
 
-> Before installing any Distribution going through their respective documentation is recommended.
+> Before installing any Distribution going through their respective documentation is recommended
 
 ### ShellCheck Output
 
