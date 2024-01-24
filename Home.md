@@ -53,6 +53,26 @@ For Instructions Follow That [Sidebar &rarr;](_Sidebar)
 
 > Before installing any Distribution going through their respective documentation is recommended.
 
+### ShellCheck Output
+
+```sh
+Line 23:
+  $@ || DIE "$@"
+  ^-- SC2068 (error): Double quote array expansions to avoid re-splitting elements.
+ 
+Line 27:
+  $@ || YELL "$@"
+  ^-- SC2068 (error): Double quote array expansions to avoid re-splitting elements.
+ 
+Line 362:
+  . "${HOME}/.nix-profile/etc/profile.d/nix.sh"
+    ^-- SC1091 (info): Not following: ./.nix-profile/etc/profile.d/nix.sh was not specified as input (see shellcheck -x).
+ 
+Line 398:
+  . "${GP}/etc/profile"
+    ^-- SC1091 (info): Not following: ./etc/profile was not specified as input (see shellcheck -x).
+```
+
 <h3>
     Thanks to the Community for Maintaining :
 </h3>
