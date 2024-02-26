@@ -3,7 +3,7 @@
 <div align="center">
 
 ┏━━━━━━━━━━━━━━━━━━━━━┓<br>
-AUNIX 📦 A__ Distro Installer  <br>
+AUNIX 📦 A_ Distro Installer  <br>
 ┗━━━━━━━━━━━━━━━━━━━━━┛
 
 *That Does The Least*
@@ -41,14 +41,6 @@ For Instructions Follow That [Sidebar &rarr;](_Sidebar)
 
 </h1>
 
-> Source code: **[here](https://codeberg.org/zz/sh)**
-
-> Mirror: **[GitHub](https://github.com/imxade/aunix)**
-
-> Create issues **[here](https://codeberg.org/zz/sh/issues)**
-
-> Continuation of **[Aunix](https://gitlab.com/z.z/sh)** on GitLab
-
 > Please, Go through the whole wiki. Instructions may change in future
 
 > Before installing any Distribution going through their respective documentation is recommended
@@ -72,6 +64,13 @@ Line 398:
   . "${GP}/etc/profile"
     ^-- SC1091 (info): Not following: ./etc/profile was not specified as input (see shellcheck -x).
 ```
+
+
+## Mirrors
+
+- **[GitHub](https://github.com/imxade/aunix)**
+
+- **[CodeBerg](https://codeberg.org/zz/sh)**
 
 <h3>
     Thanks to the Community for Maintaining :
