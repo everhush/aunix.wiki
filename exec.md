@@ -3,7 +3,7 @@
 ```sh
 git clone --depth=1 https://codeberg.org/zz/sh
 cd sh
-su root -c ./i.sh
+sudo ./i.sh
 ```
 
 > **name** of installation 
