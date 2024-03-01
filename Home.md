@@ -1,16 +1,15 @@
-<h1>
 
+<h2>
 <div align="center">
 
-┏━━━━━━━━━━━━━━━━━━━━━┓<br>
-AUNIX 📦 A_ Distro Installer  <br>
-┗━━━━━━━━━━━━━━━━━━━━━┛
+┏━━━━━━━━━━━━━━━━━┓<br>
+AUNIX 📦 Distro Installer  <br>
+┗━━━━━━━━━━━━━━━━━┛
 
 *That Does The Least*
 
 </div>
-
-</h1>
+</h2>
 
 ## Safe ?
 - **does not affect | alter the partition table**
@@ -35,11 +34,7 @@ AUNIX 📦 A_ Distro Installer  <br>
     - Nested Volumes
     - & Combination
 
-<h1>
-    
-For Instructions Follow That [Sidebar &rarr;](_Sidebar)
-
-</h1>
+# For Instructions Follow That [Sidebar &rarr;](_Sidebar)
 
 > Please, Go through the whole wiki. Instructions may change in future
 
@@ -63,30 +58,25 @@ In i.sh line 384:
     ^-----------------^ SC1091 (info): Not following: ./etc/profile was not specified as input (see shellcheck -x).
 ```
 
-
 ## Mirrors
 
 - **[GitHub](https://github.com/imxade/aunix)**
 
 - **[CodeBerg](https://codeberg.org/zz/sh)**
 
-<h3>
-    Thanks to the Community for Maintaining :
-</h3>
+### Thanks to the Community for Maintaining :
     
-[ARCH](https://archlinux.org) 
-[VOID](https://voidlinux.org)
-[ARTIX](https://artixlinux.org)
-[GENTOO](https://www.gentoo.org)
-[FUNTOO](https://www.funtoo.org)
-[ALPINE](https://alpinelinux.org)
-[NIXOS](https://nixos.org)
+[ARCH](https://archlinux.org), 
+[VOID](https://voidlinux.org),
+[ARTIX](https://artixlinux.org),
+[GENTOO](https://www.gentoo.org),
+[FUNTOO](https://www.funtoo.org),
+[ALPINE](https://alpinelinux.org),
+[NIXOS](https://nixos.org),
 [GUIX](https://guix.gnu.org)
 
 *This project only leverages their work.*
 
-<h3>
-    Disclaimer
-</h3>
+### Disclaimer
 
 The registered trademark Linux(R) is used pursuant to a sub-license from the Linux Foundation, the exclusive licensee of Linus Torvalds, owner of the mark on a worldwide basis.
