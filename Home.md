@@ -1,4 +1,3 @@
-
 <h2>
 <div align="center">
 
@@ -34,7 +33,7 @@ AUNIX 📦 Distro Installer  <br>
     - Nested Volumes
     - & Combination
 
-# For Instructions Follow That [Sidebar &rarr;](_Sidebar)
+# For Instructions Follow The [Sidebar &rarr;](_Sidebar)
 
 > Please, Go through the whole wiki. Instructions may change in future
 
