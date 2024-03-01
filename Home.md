@@ -48,21 +48,19 @@ For Instructions Follow That [Sidebar &rarr;](_Sidebar)
 ### ShellCheck Output
 
 ```sh
-Line 23:
-  $@ || DIE "$@"
-  ^-- SC2068 (error): Double quote array expansions to avoid re-splitting elements.
- 
-Line 27:
+In i.sh line 27:
   $@ || YELL "$@"
   ^-- SC2068 (error): Double quote array expansions to avoid re-splitting elements.
- 
-Line 362:
+
+
+In i.sh line 348:
   . "${HOME}/.nix-profile/etc/profile.d/nix.sh"
     ^-- SC1091 (info): Not following: ./.nix-profile/etc/profile.d/nix.sh was not specified as input (see shellcheck -x).
- 
-Line 398:
+
+
+In i.sh line 384:
   . "${GP}/etc/profile"
-    ^-- SC1091 (info): Not following: ./etc/profile was not specified as input (see shellcheck -x).
+    ^-----------------^ SC1091 (info): Not following: ./etc/profile was not specified as input (see shellcheck -x).
 ```
 
 
