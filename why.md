@@ -11,14 +11,13 @@ the distro hopping saga began
 a continuous switch between distributions in pursuit of the perfect system (yeah, stupid right ?). 
 
 This process was quite cumbersome, 
-- mostly steps became repetitive
-- especially since most live ISOs didn't support my wireless card (moral of the story: never get a Broadcom card).
+- Steps were repetitive
+- And mostly ISOs didn't support my wireless card (moral of the story: never get a Broadcom card).
 
 Here are my opinions:
 
-- Knowledge of installing a system isn't necessarily needed for using it (you can learn after getting a working system).
+- Knowledge of installing a system isn't necessarily needed for using it (one can learn better with a working system).
   - Maintaining the distro post-installation provides more valuable knowledge.
-- While installing a system through the terminal might be an achievement initially, it often becomes a time-wasting routine.
 - To learn how to build a bootable system from scratch (the usefulness of which is uncertain), consider going directly for [LFS](https://www.linuxfromscratch.org/). Bootstrapping distributions with a package manager barely teaches anything beyond using that package manager itself.
 
 So, I decided to create this.
