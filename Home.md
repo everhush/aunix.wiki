@@ -23,9 +23,9 @@ AUNIX 📦 Distro Installer  <br>
 - Also, supports **Portable installation on external drive**.
   - no extra steps required.
   - both external and internal drives are treated as first class citizen.
-- **Multiple distros can be installed :**
-    - on same block device [partition | volume ]
-    - simultaneously by executing `i.sh` multiple times
+- **Multiple distros can be installed:**
+    - On the same block device (partition or volume).
+    - Without deciding how much space each distro gets.
 - **Automatically detects and support**:
     - LUKS
     - LVM 
