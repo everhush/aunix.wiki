@@ -31,7 +31,7 @@ I aimed for simplicity so that users can easily understand how it works. Flexibi
 
 This might be wrong, but I believe `awk` is the only complex part of the script.
 
-I set some limitations for myself:
+Some limitations were set:
 
 - Only || (OR operator) can be used for conditions, any other method of testing conditions (if / else / case / [] ...) must be avoided.
 - Don't know why I haven't used loops, but will maintain the current approach for the time being.
