@@ -33,8 +33,9 @@ This might be wrong, but I believe `awk` is the only complex part of the script.
 
 I set some limitations for myself:
 
-- No predefined conditional statements, only conditional operators (no loops have been used yet, but will be if necessary).
-- Use only a limited number of commands and dependencies, sticking to the absolute necessities.
+- Only || (OR operator) can be used for conditions, any other method of testing conditions (if / else / case / [] ...) must be avoided.
+- Don't know why I haven't used loops, but will maintain the current approach for the time being.
+- Use only a limited number of commands and keep the dependencies low, sticking to the absolute necessities.
 
 This approach helped improve my thinking skills (or maybe not).
 
