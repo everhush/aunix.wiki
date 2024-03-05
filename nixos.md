@@ -2,9 +2,7 @@
 
      > DISTRO ID    : NIXOS  # in uppercase
 
-### recommended minimum packages
-
-> no packages are required
+### No packages are mandatory
 
 	 > packages  : gawk gcc git vim 
  
