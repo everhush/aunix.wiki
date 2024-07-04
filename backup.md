@@ -9,7 +9,7 @@ The **script** installs the distributions in a way making it easier to
   - backing up subvolumes created **by user**, other other than root i.e. ```/``` is out of scope for this page
 - boot into backups
 
-### Backup and Upgade
+### Backup and Upgrade
 
 > considering **btrfs-progs** and **gawk** is already installed, save the below script somewhere.
 
