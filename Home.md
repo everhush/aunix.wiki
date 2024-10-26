@@ -16,6 +16,11 @@ AUNIX 📦 Distro Installer  <br>
 - **does not affect existing Operating Systems**
   - Yes, the script will not affect any **Windows, linux** or any other OS.
 
+### Code Base is a complete Mess
+
+- Yes, and that was intentional.
+- I may consider rewriting it the proper way in future, but this one will remain the way it is.
+
 ## Features
 - **You choose, which package gets installed**
 - **Can be used from any working GNU/Linux Distro [Already installed | Live image].**
