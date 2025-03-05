@@ -2,10 +2,10 @@
 <div align="center">
 
 ┏━━━━━━━━━━━━━━━━━┓<br>
-AUNIX 📦 Distro Installer  <br>
+AUNIX 📦 Installer That Does The Least  <br>
 ┗━━━━━━━━━━━━━━━━━┛
 
-*That Does The Least*
+*Newcomers with time in hands are the ones confused. Experienced folks prefer scripts, either their own or others*
 
 </div>
 </h2>
