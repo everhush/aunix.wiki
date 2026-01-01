@@ -18,25 +18,34 @@ AUNIX 📦 Installer That Does The Least  <br>
 
 ### Code Base is a complete Mess
 
-- Yes, and that was intentional.
+- Yes, and that wasn't unintentional .
 - I may consider rewriting it the proper way in future, but this one will remain the way it is.
 
 ## Features
-- **You choose, which package gets installed**
-- **Can be used from any working GNU/Linux Distro [Already installed | Live image].**
-  - i.e. **ISO | Live image is not a necessity.**
-- Also, supports **Portable installation on external drive**.
-  - no extra steps required.
-  - both external and internal drives are treated as first class citizen.
-- **Multiple distros can be installed:**
-    - On the same block device (partition or volume).
-    - Without deciding how much space each distro gets.
-- **Automatically detects and support**:
-    - LUKS
-    - LVM 
-    - LVM-RAID
-    - Nested Volumes
-    - & Combination
+
+* **User-controlled package selection**
+  Install exactly the packages you want—no mandatory defaults.
+
+* **Runs on any GNU/Linux system**
+  Works from an existing installation or a live environment.
+  **No custom ISO or live image required.**
+
+* **Portable installation support**
+  Install directly to external drives with no additional steps.
+  External and internal drives are treated equally.
+
+* **Multiple distributions on a single device**
+
+  * Install multiple distros on the same partition or volume
+  * No need to predefine or split disk space per distribution
+
+* **Automatic storage stack detection**
+
+  * LUKS (encryption)
+  * LVM
+  * LVM RAID
+  * Nested volumes
+  * Any combination of the above
 
 # For Instructions Follow The [Sidebar &rarr;](_Sidebar)
 
