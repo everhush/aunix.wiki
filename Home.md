@@ -5,7 +5,7 @@
 AUNIX 📦 Installer That Does The Least  <br>
 ┗━━━━━━━━━━━━━━━━━┛
 
-*Newcomers with time in hands are the ones confused. Experienced folks prefer scripts, either their own or others*
+<!-- *Newcomers with time in hands are the ones confused. Experienced folks prefer scripts, either their own or others* -->
 
 </div>
 </h2>
@@ -24,15 +24,14 @@ AUNIX 📦 Installer That Does The Least  <br>
 ## Features
 
 * **User-controlled package selection**
-  Install exactly the packages you want—no mandatory defaults.
-
+  * Install exactly the packages you want.
 * **Runs on any GNU/Linux system**
-  Works from an existing installation or a live environment.
-  **No custom ISO or live image required.**
+  * Works from an existing installation or a live environment.
+  * **No custom ISO or live image required.**
 
 * **Portable installation support**
-  Install directly to external drives with no additional steps.
-  External and internal drives are treated equally.
+  * Install directly to external drives with no additional steps.
+  * External and internal drives are treated equally.
 
 * **Multiple distributions on a single device**
 
