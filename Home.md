@@ -30,7 +30,7 @@ AUNIX 📦 Installer That Does The Least  <br>
   * **No custom ISO or live image required.**
 
 * **Portable installation support**
-  Can install directly to external drives with no additional steps.
+  * Can install directly to external drives with no additional steps.
   
 * **Multiple distributions on a single device with BTRFS**
 
